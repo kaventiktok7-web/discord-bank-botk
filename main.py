@@ -191,5 +191,4 @@ async def commands_list(interaction: discord.Interaction):
         "/اوامر"
     )
 
-bot.run
-()
+bot.run (MTQ1NjU3OTU4ODk4NDY3MjMxNg.GGhXi_.5n_Bi9dtpcyTr4qpMKq3aeqKmTWhW8UuZI9bNE)
